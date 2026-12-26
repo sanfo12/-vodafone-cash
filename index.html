@@ -14,12 +14,11 @@
   .hint { background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-bottom:12px; line-height:1.7; }
   .table-wrap { width:100%; overflow:hidden; background:#fff; border:1px solid var(--line); border-radius:10px; box-shadow:0 3px 12px #14213d0d; }
   table { width:100%; border-collapse:collapse; table-layout:fixed; min-width:0; }
-  td { padding:10px 4px; border-bottom:1px solid var(--line); vertical-align:middle; }
+  td { padding:10px 4px; border-bottom:2px solid #aeb8c6; vertical-align:middle; }
   tr:last-child td { border-bottom:0; }
   .num { width:8%; text-align:center; }
   .badge { display:inline-flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:50%; background:#111; color:white; font-size:16px; font-weight:900; }
   .name { width:42%; padding-right:8px; direction:auto; unicode-bidi:plaintext; text-align:left; font-size:clamp(11px,3.2vw,16px); line-height:1.25; font-weight:700; white-space:nowrap; overflow:visible; letter-spacing:-.25px; }
-  .name.long { font-size:clamp(8.5px,2.35vw,11.5px); letter-spacing:-.35px; }
   .phone-cell { width:50%; direction:ltr; text-align:left; white-space:nowrap; position:relative; padding-right:70px; }
   .phone-num { display:inline-flex; align-items:center; justify-content:center; width:30px; height:30px; border-radius:50%; background:#111; color:#fff; font-weight:900; font-size:15px; margin-right:3px; vertical-align:middle; }
   .phone { font-size:clamp(14px,3.8vw,18px); font-weight:800; color:var(--red); letter-spacing:-.25px; }
@@ -31,7 +30,6 @@
     td { padding:8px 2px; }
     .badge { width:31px; height:31px; font-size:14px; }
     .name { font-size:clamp(10px,3vw,12px); }
-    .name.long { font-size:clamp(8px,2.15vw,9.5px); }
     .phone { font-size:clamp(12px,3.5vw,14px); }
     .phone-num { width:27px; height:27px; font-size:13px; }
     button { padding:7px 8px; font-size:13px; min-width:46px; right:-2px; }
@@ -56,7 +54,7 @@ const contacts = [
   ["Emad H**** M*******", "01011840008"],
   ["Yasmeen S*** A****", "01018976272"],
   ["Mahmoud H****", "01019210324"],
-  ["Emad H**** M****** D****** E*****", "01060457601"],
+  ["Emad H**** M****** D****** E", "01060457601"],
   ["Nagat i***** A** E********", "01023318599"],
   ["أحمد ح****", "01066615668"],
   ["محمد ع**", "01557700670"],
@@ -75,7 +73,26 @@ const contacts = [
   ["hend G**G**S", "01040980613"],
   ["hend G**G**S", "01093455276"],
   ["Mohamed M***M***E", "01092406617"],
-  ["Mohamed M***M***E", "01010519662"]
+  ["Mohamed M***M***E", "01010519662"],
+  ["Marwan A********* A", "01065045374"],
+  ["Marwan A********* A", "01035019226"],
+  ["Abdallah A**** M", "01037524251"],
+  ["Abdallah A**** M", "01037527056"],
+  ["Abdelrehim A******* F", "01037761962"],
+  ["Abdelrehim A******* F", "01095776273"],
+  ["Mohamed A**** M****** A", "01095469356"],
+  ["Mohamed A**** M****** A", "01037792624"],
+  ["Mohamed S***** M", "01034104796"],
+  ["Khaled H***** M****** F", "01028639143"],
+  ["Ameen F**** A** A", "01043707681"],
+  ["Mohamed A**** A**** A", "01064760079"],
+  ["Mohamed A**** A**** A", "01064548668"],
+  ["Moustafa M****** A** B", "01007425218"],
+  ["Moustafa M****** A** B", "01060241857"],
+  ["Ziad A******* A******* M", "01039518428"],
+  ["Ziad A******* A******* M", "01039515635"],
+  ["Ahmed M****** A**** S", "01035822402"],
+  ["Ahmed M****** A**** S", "01098055604"]
 ];
 const tbody = document.getElementById("rows");
 contacts.forEach(([name, phone], i) => {
